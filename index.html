@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Таймер раундов</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="timer-card">
+      <div class="round-counter">Раунд: <span id="round">1</span></div>
+  
+    <div class="status" id="status">Готов к работе</div>
+    <div class="display" id="display">03:00</div>
+
+    <div class="presets">
+      <button class="preset-btn" data-time="180">3 мин (Раунд)</button>
+      <button class="preset-btn" data-time="60">1 мин (Отдых)</button>
+      <button class="preset-btn" data-time="30">30 сек (Спурт)</button>
+    </div>
+
+    <div class="controls">
+      <button class="btn start" id="start-btn">Старт</button>
+      <button class="btn pause" id="pause-btn">Пауза</button>
+      <button class="btn reset" id="reset-btn">Сброс</button>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

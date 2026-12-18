@@ -1,0 +1,83 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  font-family: system-ui, sans-serif;
+  background: #0f172a;
+  color: #f8fafc;
+}
+
+.timer-card {
+  width: 100%;
+  max-width: 420px;
+  padding: 32px 24px;
+  border-radius: 20px;
+  background: #1e293b;
+  border: 1px solid #334155;
+  text-align: center;
+}
+
+.status {
+  font-size: 16px;
+  color: #94a3b8;
+  margin-bottom: 8px;
+}
+
+.display {
+  font-size: 72px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  margin: 12px 0 24px;
+  color: #38bdf8;
+}
+
+.presets, .controls {
+  display: flex;
+  gap: 10px;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.presets {
+  margin-bottom: 20px;
+}
+
+button {
+  padding: 12px 16px;
+  border: none;
+  border-radius: 10px;
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: opacity 0.2s, transform 0.1s;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+.preset-btn {
+  background: #334155;
+  color: #e2e8f0;
+  font-size: 13px;
+}
+
+.start { background: #10b981; color: #fff; flex: 1; }
+.pause { background: #f59e0b; color: #fff; flex: 1; }
+.reset { background: #ef4444; color: #fff; flex: 1; }
+.round-counter {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #0f172a;
+  color: #38bdf8;
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 12px;
+}
